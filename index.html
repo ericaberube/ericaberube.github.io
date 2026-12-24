@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Erica Berube portfolio</title>
+<meta name="description" content="Portfolio of Erica Berube, an information science student at the University of Michigan: data analysis, UX research and workflow automation projects.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121315);--ink:light-dark(#121212,#f3f3f1);--soft:light-dark(#55575c,#b4b6bb);--rule:light-dark(#d9dadd,#3a3c41);--blue:light-dark(#1f4fd8,#7fa0ff);--mute:light-dark(#b3b7c0,#666b76);--field:light-dark(#ffd94a,#ffd94a);--cell:light-dark(#fff,#fff);--wash:light-dark(#eaf0ff,#1b2338)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Libre Franklin",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}ul,ol{padding:0;list-style:none}
+a{color:inherit;text-underline-offset:3px}a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.w{max-width:1160px;margin:auto;padding-inline:max(5vw,18px)}
+header{background:var(--field);color:#121212}
+header .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(28px,4vw,56px)}
+h1{font-size:clamp(38px,5vw,52px);line-height:1.05;font-weight:800;letter-spacing:-.02em}
+header p{margin-top:16px;max-width:34em}
+.links{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px;font-weight:600}.links a{padding-block:10px}
+.clues{margin-top:18px;border-top:3px solid #121212}
+.clues h2{font-size:17px;line-height:1.3;letter-spacing:0;padding:10px 0;border-bottom:1px solid #12121240}
+.clues a{display:grid;grid-template-columns:1.6em 1fr;padding:11px 0;border-bottom:1px solid #12121240;text-decoration:none;line-height:1.35}
+.clues a:hover span{text-decoration:underline}.clues b{font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(11,1fr);gap:2px;background:#121212;border:3px solid #121212;aspect-ratio:1}
+.grid>*{position:relative;display:grid;place-items:center;font-weight:600;font-size:clamp(14px,2.5vw,29px);line-height:1;color:#121212;text-decoration:none}
+.grid .c{background:#fff}.grid .n{background:#a9c3ff}.grid a.c:hover,.grid a.c.on{background:#ffd94a}
+.grid i{position:absolute;top:2px;left:3px;font:600 clamp(8px,.9vw,11px)/1 "Libre Franklin",Arial,sans-serif}
+article{border-top:3px solid var(--ink);padding-block:clamp(32px,5vw,64px)}
+main article:first-child{border:0}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px clamp(28px,5vw,72px);align-items:end;margin-bottom:34px}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.08;font-weight:800;letter-spacing:-.015em;text-wrap:balance}
+.kind{font-weight:600;color:var(--soft);font-size:15px;margin-bottom:10px}
+h3{font-size:18px;line-height:1.3;font-weight:800;margin-bottom:6px}
+.sub{font-size:14px;color:var(--soft);line-height:1.4;margin-bottom:14px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(22px,3vw,44px)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px clamp(28px,5vw,72px)}
+.gap{margin-top:36px}@media(min-width:761px){.three .sub{min-height:2.8em}}
+.bar{margin-bottom:14px}.bar p{display:flex;justify-content:space-between;gap:10px;font-size:15px;line-height:1.35;margin-bottom:4px}.bar b{font-weight:800}
+.bar div{border-left:1px solid var(--soft)}.bar span{display:block;height:20px;background:var(--mute);border-radius:0 4px 4px 0}.bar .hi{background:var(--blue)}
+.note{font-size:14px;color:var(--soft);line-height:1.5}
+.shot img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:6px}.shot figcaption{font-size:14px;color:var(--soft);margin-top:8px;line-height:1.45}
+.wide{overflow-x:auto}.wide img{background:#fff}@media(max-width:760px){.wide img{width:640px;max-width:none}}pre{margin:0;background:var(--wash);border-radius:6px;padding:18px;overflow-x:auto;font:14px/1.6 ui-monospace,Menlo,Consolas,monospace}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px}
+.flow li{background:var(--wash);padding:18px}.flow li:last-child{background:var(--blue);color:light-dark(#fff,#121212)}.flow b{display:block;font-weight:800;margin-bottom:4px}.flow p{font-size:15px;line-height:1.45}
+.review{margin-bottom:12px}.review th,.review td{text-align:left;padding:11px 14px;font-size:15px;line-height:1.4;vertical-align:top;border:1px solid var(--rule)}.review td:last-child{font-weight:600}.review .n td{background:light-dark(#d9f2dc,#1d4025)}.review .c td{background:light-dark(#fff3b8,#4a4010)}.review .q td{background:light-dark(#ffdfc2,#55300f)}@media(max-width:760px){.stack thead{display:none}.stack tr{display:block;margin-bottom:12px;border:1px solid var(--rule)}.review td{display:grid;grid-template-columns:6.5em minmax(0,1fr);border:0;padding:6px 14px}.review td::before{content:attr(data-l);font-weight:400;color:var(--soft)}}.steps{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:12px}.steps li:last-child{background:var(--wash);color:inherit}@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}.code{max-height:460px;overflow:auto}.mine li:last-child{background:var(--wash);color:inherit}.mine li:first-child{background:var(--blue);color:light-dark(#fff,#121212)}.plot{position:relative}.plot svg{display:block;width:100%;height:380px;overflow:visible}.plot text{fill:var(--soft);font-size:13px}.plot .k{fill:var(--ink);font-weight:600}.plot line{stroke:var(--rule)}.plot circle{fill:var(--blue);stroke:var(--bg);stroke-width:2}#tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:14px;line-height:1.35;padding:6px 10px;border-radius:4px;width:max-content;max-width:210px}details{margin-top:10px;font-size:15px}summary{cursor:pointer;padding-block:10px;font-weight:600}table{width:100%;border-collapse:collapse}th,td{text-align:right;padding:5px 0;border-bottom:1px solid var(--rule);font-variant-numeric:tabular-nums}th:first-child,td:first-child{text-align:left}
+.dots li{padding-left:18px;position:relative;margin-bottom:8px}.dots li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;background:var(--ink)}
+.big{font-size:clamp(30px,4.6vw,52px);font-weight:800;line-height:1.05;letter-spacing:-.02em}
+footer{background:var(--field);color:#121212;padding-block:clamp(32px,4vw,56px)}footer h2{margin-bottom:8px}footer p{max-width:36em}footer h3{margin-top:0}
+@media(max-width:760px){header .w,.top,.three,.two{grid-template-columns:minmax(0,1fr)}.flow{grid-template-columns:minmax(0,1fr)}body{font-size:16px}.grid>*{font-size:4.6vw}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px clamp(20px,3vw,40px);border-block:1px solid var(--rule);padding-block:18px}.facts dt{font-size:14px;color:var(--soft);margin-bottom:2px}.facts dd{font-weight:600;line-height:1.4}.found{max-width:46em}@media(max-width:760px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px clamp(24px,4vw,52px);counter-reset:s;margin-top:12px}.how li{counter-increment:s;padding-left:34px;position:relative}.how li::before{content:counter(s);position:absolute;left:0;top:0;font-size:26px;line-height:1.05;font-weight:800;color:var(--blue)}.how b{font-weight:800}.how p{font-size:16px;line-height:1.5}.plain{margin-top:10px}@media(max-width:760px){.how{grid-template-columns:minmax(0,1fr)}}
+.mid{align-items:center}
+.photos{display:grid;grid-template-columns:minmax(0,2.03fr) minmax(0,1fr);gap:14px}.photos img{display:block;width:100%;height:100%;object-fit:cover;border-radius:6px}.photos img:first-child{grid-row:span 2}@media(max-width:760px){.photos{grid-template-columns:repeat(2,minmax(0,1fr))}.photos img:first-child{grid-row:auto;grid-column:span 2}}
+</style></head><body>
+<header><div class="w"><div>
+<h1>Erica Berube</h1>
+<p>I study information science at the University of Michigan, and I like turning messy data into clear answers. I work in Python, SQL, R, Excel and Tableau. I also <a href="#crossword">write crosswords</a> for The Michigan Daily. Pick a word to jump to a description of something I worked on.</p>
+<p class="links"><a href="mailto:eberube@umich.edu">eberube@umich.edu</a><a href="https://www.linkedin.com/in/erica-berube-150ebc">LinkedIn</a></p></div>
+<nav class="grid" id="grid" aria-label="Projects, shown as a crossword. Erica Berube runs down the middle."></nav>
+</div></header>
+<main class="w">
+<article id="policy"><div class="top"><div><p class="kind">Consulting internship · 804 Advisory, summer 2026</p><h2>A Claude skill that tracks energy rules across government and the power grid</h2></div>
+<p>I helped maintain an Excel tracker of the bills, rules and cases that affect data centers and energy, from Congress to regional grid operators to dozens of states. Updating it by hand was slow, so I built a custom Claude skill, a set of written instructions the AI follows each time.</p></div>
+<dl class="facts"><div><dt>Type</dt><dd>Workflow automation and regulatory research</dd></div><div><dt>Tools</dt><dd>Claude, Excel</dd></div><div><dt>My role</dt><dd>Consulting intern</dd></div><div><dt>Result</dt><dd>About three hours of daily work now takes 10 to 15 minutes</dd></div></dl>
+<div class="two gap"><div><h3>What I did</h3><ul class="dots plain"><li><b>Build the skill:</b> Made it find new developments, check existing ones for changes, and draft the updates in a set format. I wrote its rules for sources, categories and human review.</li><li><b>Check the data:</b> Audited the tracker, comparing bill statuses and dockets against primary sources.</li><li><b>Teach the team:</b> Taught several staff members to use the skill.</li></ul></div>
+<div><h3>What the tracker covers</h3><ul class="dots plain"><li><b>Federal government:</b> Bills in Congress and White House actions.</li><li><b>Federal energy oversight:</b> FERC, which regulates power across state lines, and NERC, which sets reliability standards.</li><li><b>Regional grid operators:</b> Rule changes at organizations such as PJM, MISO and SPP, which run the power grid across groups of states.</li><li><b>States and communities:</b> State bills, utility commission cases, local opposition and lawsuits.</li></ul></div></div>
+<div class="gap"><h3>Every update waits for a person to approve it</h3><p class="sub">New and changed rows are highlighted in the Excel tracker, so reviewers can go straight to them. Anything without a solid source is flagged instead of treated as fact.</p>
+<table class="review stack"><thead><tr><th>Where</th><th>Type</th><th>Item</th><th>Status</th><th>What it means</th></tr></thead><tbody>
+<tr class="n"><td>State A</td><td>Legislation</td><td>Sample data center bill</td><td>Introduced</td><td>Green: new item</td></tr>
+<tr class="c"><td>Grid operator</td><td>Rule change</td><td>Sample data center connection rule</td><td>Was proposed, now approved</td><td>Yellow: something changed</td></tr>
+<tr class="q"><td>County</td><td>Local opposition</td><td>Sample county building pause</td><td>Not confirmed</td><td>Orange: a person needs to decide</td></tr>
+<tr><td>Federal</td><td>Legislation</td><td>Sample permitting bill</td><td>Out of committee</td><td>No color: reviewed and approved</td></tr></tbody></table>
+<p class="note">Illustration with made-up rows, not 804 Advisory data.</p></div></article>
+
+<article id="cravings"><div class="top"><div><p class="kind">Class project · Quantitative methods</p><h2>Survey analysis of cigarette cravings</h2></div>
+<p>I took a national health survey from raw responses to finished charts, asking how cigarette cravings differ by gender, age, income and health, then presented the results.</p></div>
+<dl class="facts"><div><dt>Type</dt><dd>Statistical analysis and data visualization</dd></div><div><dt>Tools</dt><dd>Excel, R, Tableau, PowerPoint</dd></div><div><dt>Data</dt><dd>2016 National Survey on Drug Use and Health, 21,036 people</dd></div><div><dt>What I made</dt><dd>A set of Tableau charts and a PowerPoint presentation</dd></div></dl>
+<div class="gap"><h3>How I did it</h3><ol class="how"><li><b>Clean the data</b><p>Got the raw survey answers ready to compare across gender, age, income and health.</p></li><li><b>Analyze it in Excel and R</b><p>Used chi-square tests for the group differences, ANOVA for income, and a linear regression that controlled for gender, race and trying to cut down on alcohol.</p></li><li><b>Present it in Tableau and PowerPoint</b><p>Turned the results into charts and slides for people who don’t work with statistics.</p></li></ol></div>
+<div class="two gap mid"><figure class="shot"><div class="wide"><img src="img/cravings-health.png" width="721" height="463" alt="Tableau stacked bar chart of cigarette cravings by health status. Extremely true rises from 5.10% in excellent health to 15.37% in fair or poor health."></div><figcaption>Stacked bar chart I made in Tableau: cravings by health status.</figcaption></figure>
+<p class="found"><b>In short:</b> stronger cravings went with worse health, older age and lower income. These are patterns, not proof of cause.</p></div>
+<figure class="shot gap"><div class="wide"><img src="img/cravings-income.png" width="2050" height="436" alt="Tableau bar chart of income differences from the regression, compared with people who answered extremely true: very true $3,735, moderately true $4,249, somewhat true $4,650, not at all true $6,944."></div><figcaption>My regression results, charted in Tableau.</figcaption></figure></article>
+
+<article id="privacy"><div class="top"><div><p class="kind">Class project · Student AI data rights</p><h2>User research and a Chrome extension prototype</h2></div>
+<p>My team asked how students could keep control of their data when a class calls for AI tools. We ran the research, then designed and built a prototype around what we heard.</p></div>
+<dl class="facts"><div><dt>Type</dt><dd>UX research and design</dd></div><div><dt>Tools</dt><dd>Survey, interviews, Claude for building the prototype</dd></div><div><dt>My role</dt><dd>UX researcher and designer, team of 5</dd></div><div><dt>What we made</dt><dd>A working Chrome extension prototype</dd></div></dl>
+<div class="gap"><h3>How we did it</h3><ol class="how"><li><b>Survey</b><p>Asked 50 University of Michigan students how they feel about AI use and data sharing in class.</p></li><li><b>Interviews</b><p>Talked with 5 students and 2 professors to understand the reasons behind the answers.</p></li><li><b>Prototype</b><p>Built plain-language data labels, a no-data-sharing option and prompt history controls for ChatGPT, Claude and U-M GPT.</p></li></ol></div>
+<div class="two gap"><figure class="shot"><img src="img/umgpt-prototype.jpg" width="1328" height="896" alt="Prototype pop-up on U-M GPT titled Before you start: your data, with a button to continue and one to request a no-data-sharing option"><figcaption>Before first use, the prototype explains what is collected and lets students request a no-data-sharing option.</figcaption></figure>
+<figure class="shot"><img src="img/chatgpt-prototype.jpg" width="1400" height="850" alt="Prototype data label over a ChatGPT page, listing what the tool collects, who receives it and whether it trains models"><figcaption>On ChatGPT, a plain-language label says what the tool collects, who receives it and whether it trains models.</figcaption></figure></div>
+<p class="links"><a href="https://claude.ai/artifact/Q2CptkqkHBz2bqmN7iQEte#page-dcb81aee8d83">Try the interactive prototype</a></p>
+<p class="found gap"><b>In short:</b> many students felt they couldn’t say no to AI in class without risking their grade, which shaped the no-data-sharing option.</p></article>
+
+<article id="baseball"><div class="top"><div><p class="kind">Class project · Baseball attendance</p><h2>A data pipeline built from three sources</h2></div>
+<p>My team wanted to know what affects crowds and scoring at Major League Baseball games. We collected the data ourselves with code, stored it in one database, then analyzed and charted it.</p></div>
+<dl class="facts"><div><dt>Type</dt><dd>Data collection, database design and analysis</dd></div><div><dt>Tools</dt><dd>Python, SQL, SQLite, Matplotlib, Beautiful Soup, APIs</dd></div><div><dt>My role</dt><dd>Data analyst and developer, team of 3</dd></div><div><dt>What we made</dt><dd>A database of 222 games with 654 rows across five linked tables</dd></div></dl>
+<div class="gap"><h3>How we did it</h3><ul class="flow mine"><li><b>Games: my part</b><p>I wrote the Python code that collects scores, attendance and stadium locations from the MLB Stats API.</p></li><li><b>Weather</b><p>A teammate pulled the weather for each game from the Open-Meteo API.</p></li><li><b>Payrolls</b><p>A teammate scraped team payrolls from Baseball-Reference with Beautiful Soup.</p></li><li><b>Calculations: shared</b><p>I wrote the stadium attendance calculation and helped with the ones on rain, temperature and payroll.</p></li></ul></div>
+<div class="two gap"><figure class="shot"><img src="img/stadium-attendance.png" width="900" height="1000" alt="Original Matplotlib bar chart of average attendance at all 30 stadiums, with lines for the mean of 29,201 and the median of 29,984"><figcaption>Chart I made in Matplotlib: average attendance at all 30 stadiums.</figcaption></figure>
+<div><h3>SQL I wrote</h3><p>This query matches each game to its stadium and averages the crowds. It skips games recorded with no attendance.</p><pre class="gap">SELECT venues.name,
+       AVG(games.attendance),
+       COUNT(*)
+FROM games
+JOIN venues
+  ON games.venue_id = venues.venue_id
+WHERE games.attendance &gt; 0
+GROUP BY venues.name
+ORDER BY AVG(games.attendance) DESC</pre><h3 class="gap">Python I wrote</h3><p>The league’s schedule data doesn’t include attendance or stadium coordinates. They sit in two other parts of the API, so for each new game my code makes extra requests and saves everything together.</p><details><summary>See a sample of the code I wrote</summary><pre class="code"># Code for MLB api (erica)
+import os
+import sqlite3
+import requests
+BASE_URL = &quot;https://statsapi.mlb.com/api/v1&quot;
+DB_NAME = os.path.join(os.path.dirname(os.path.abspath(__file__)), &quot;final_project.db&quot;)
+def set_up_database():
+    conn = sqlite3.connect(DB_NAME)
+    cur = conn.cursor()
+    cur.execute(&quot;&quot;&quot;
+        CREATE TABLE IF NOT EXISTS teams ( team_id INTEGER PRIMARY KEY, name TEXT)
+    &quot;&quot;&quot;)
+    cur.execute(&quot;&quot;&quot;
+        CREATE TABLE IF NOT EXISTS venues ( venue_id INTEGER PRIMARY KEY, name TEXT, latitude REAL, longitude REAL)
+        &quot;&quot;&quot;)
+    cur.execute(&quot;&quot;&quot;
+        CREATE TABLE IF NOT EXISTS games ( game_id INTEGER PRIMARY KEY, date TEXT, home_team_id INTEGER, away_team_id INTEGER, venue_id INTEGER, home_score INTEGER, away_score INTEGER, total_runs INTEGER, attendance INTEGER)
+        &quot;&quot;&quot;)
+    conn.commit()
+    return cur, conn
+
+def get_schedule():
+    url = BASE_URL + &quot;/schedule?sportId=1&amp;season=2026&amp;gameType=R&quot;
+    response = requests.get(url)
+    data = response.json()
+    finished_games = []
+    for day in data[&quot;dates&quot;]:
+        for game in day[&quot;games&quot;]:
+            if game[&quot;status&quot;][&quot;detailedState&quot;] == &quot;Final&quot;:
+                finished_games.append(game)
+    return finished_games
+
+def get_saved_game_ids(cur):
+    cur.execute(&quot;SELECT game_id FROM games&quot;)
+    rows = cur.fetchall()
+    saved_ids = []
+    for row in rows:
+        saved_ids.append(row[0])
+    return saved_ids
+
+def store_games(cur, conn):
+    games = get_schedule()
+    saved_ids = get_saved_game_ids(cur)
+    new_rows = 0
+    for game in games:
+        if game[&quot;gamePk&quot;] in saved_ids:
+            continue
+        game_id = game[&quot;gamePk&quot;]
+        home_team_id = game[&quot;teams&quot;][&quot;home&quot;][&quot;team&quot;][&quot;id&quot;]
+        away_team_id = game[&quot;teams&quot;][&quot;away&quot;][&quot;team&quot;][&quot;id&quot;]
+        home_team_name = game[&quot;teams&quot;][&quot;home&quot;][&quot;team&quot;][&quot;name&quot;]
+        home_score = game[&quot;teams&quot;][&quot;home&quot;][&quot;score&quot;]
+        away_team_name = game[&quot;teams&quot;][&quot;away&quot;][&quot;team&quot;][&quot;name&quot;]
+        away_score = game[&quot;teams&quot;][&quot;away&quot;][&quot;score&quot;]
+        total_runs = home_score + away_score
+        date = game[&quot;officialDate&quot;]
+        venue_id = game[&quot;venue&quot;][&quot;id&quot;]
+        venue_name = game[&quot;venue&quot;][&quot;name&quot;]
+        url = BASE_URL + &quot;/venues/&quot; + str(venue_id) + &quot;?hydrate=location&quot;
+        response = requests.get(url)
+        venue_data = response.json()
+        latitude = venue_data[&quot;venues&quot;][0][&quot;location&quot;][&quot;defaultCoordinates&quot;][&quot;latitude&quot;]
+        longitude = venue_data[&quot;venues&quot;][0][&quot;location&quot;][&quot;defaultCoordinates&quot;][&quot;longitude&quot;]
+        feed_url = &quot;https://statsapi.mlb.com/api/v1.1/game/&quot; + str(game_id) + &quot;/feed/live&quot;
+        feed_data = requests.get(feed_url).json()
+        attendance = feed_data[&quot;gameData&quot;][&quot;gameInfo&quot;].get(&quot;attendance&quot;)   
+        cur.execute(&quot;INSERT OR IGNORE INTO teams (team_id, name) VALUES(?,?)&quot;, (home_team_id, home_team_name))
+        new_rows += cur.rowcount
+        cur.execute(&quot;INSERT OR IGNORE INTO teams (team_id, name) VALUES(?,?)&quot;, (away_team_id, away_team_name))
+        new_rows += cur.rowcount
+        cur.execute(&quot;INSERT OR IGNORE INTO venues (venue_id, name, latitude, longitude) VALUES (?, ?, ?, ?)&quot;, (venue_id, venue_name, latitude, longitude))
+        new_rows += cur.rowcount
+        cur.execute(&quot;&quot;&quot;INSERT INTO games (game_id, date, home_team_id, away_team_id, venue_id, home_score, away_score, total_runs, attendance)
+            VALUES(?, ?, ?, ?, ?, ?, ?, ?, ?)&quot;&quot;&quot;, (game_id, date, home_team_id, away_team_id, venue_id, home_score, away_score, total_runs, attendance))
+        new_rows += cur.rowcount
+        if new_rows &gt;= 22:
+            break
+    conn.commit()
+
+   
+def main():
+    cur, conn = set_up_database()
+    store_games(cur, conn)
+    cur.execute(&quot;SELECT COUNT(*) FROM games&quot;)
+    print(&quot;Games saved:&quot;, cur.fetchone()[0])
+    cur.execute(&quot;SELECT * FROM games LIMIT 3&quot;)
+    print(cur.fetchall())
+    conn.close()
+
+
+if __name__ == &quot;__main__&quot;:
+    main()</pre></details></div></div>
+<p class="found gap"><b>In short:</b> teams with higher payrolls drew bigger crowds. Rainy days drew smaller ones, though location may explain part of that.</p></article>
+
+<article id="crossword"><div class="top"><div><p class="kind">Outside of class · The Michigan Daily, games editor</p><h2>I also write crosswords</h2></div>
+<p>I write about two original crosswords and other games a week for The Michigan Daily. This one ran on Sunday, February 8, 2026.</p></div>
+<figure class="shot"><div class="wide"><img src="img/crossword.png" width="2026" height="1206" alt="Crossword from The Michigan Daily dated Sunday, February 8, 2026, puzzle by Erica Berube, edited by Kiran Parekh, with an empty 15 by 15 grid and the start of the clue lists"></div></figure>
+<p class="links"><a href="https://games.michigandaily.com/crosswords/2026/02/08">Play this puzzle</a><a href="https://www.michigandaily.com/crosswords/constructor-notes-2026-02-08/">Read the constructor notes</a></p></article>
+<article id="coach"><div class="top"><div><p class="kind">Before college · Social Coach, 2023 to 2025</p><h2>Helping seniors with technology</h2></div>
+<p>I spent two years as a technology coach at senior residences in the Washington, D.C. area. I taught devices, video calls and social media so older adults could stay connected with their families, and I shaped each one-on-one lesson around what that person wanted to learn.</p></div>
+<div class="photos"><img src="img/coach-lesson.jpg" width="1600" height="1200" alt="Three young people and an older man lean over a table, looking at phones together. A Social Coach booklet sits in front of them.">
+<img src="img/coach-conversation.jpg" width="1000" height="750" alt="A young woman and an older man talk across a small table in a lounge.">
+<img src="img/coach-residence.jpg" width="1000" height="750" alt="People sit around a table in the bright, two-story common area of a senior residence."></div></article>
+</main>
+<footer><div class="w"><h2>Get in touch</h2><p>I’m studying for a Bachelor of Science in Information with a focus in UX Design and a minor in Human-Centered AI. I expect to graduate in May 2029.</p>
+<p class="links"><a href="mailto:eberube@umich.edu">eberube@umich.edu</a><a href="https://www.linkedin.com/in/erica-berube-150ebc">LinkedIn</a></p></div></footer>
+<script>{
+const $=i=>document.getElementById(i);
+// Crossword: each word is [row, first column, text, section, screen reader label]
+const words=[[1,3,'CRAVINGS','cravings','Cravings: survey analysis in R, Excel and Tableau'],[3,0,'POLICY','policy','Policy: a Claude skill that tracks energy rules'],[5,0,'BASEBALL','baseball','Baseball: a data pipeline in Python and SQL'],[7,3,'PRIVACY','privacy','Privacy: user research and a Chrome extension prototype']];
+const cells={};[...'ERICABERUBE'].forEach((l,r)=>cells[r+','+4]={l,n:1});
+words.forEach(([r,c,t,id],k)=>[...t].forEach((l,j)=>{const q=r+','+(c+j);cells[q]={l,id,n:cells[q]?1:0,num:j?0:k+2}}));cells['0,4'].num=1;
+let h='';for(let r=0;r<11;r++)for(let c=0;c<11;c++){const x=cells[r+','+c];h+=!x?'<span></span>':x.id?`<a ${x.num?`aria-label="${words.find(w=>w[3]===x.id)[4]}"`:'tabindex="-1" aria-hidden="true"'} href="#${x.id}" data-w="${x.id}" class="c${x.n?' n':''}">${x.num?`<i>${x.num}</i>`:''}${x.l}</a>`:`<span class="c n">${x.num?`<i>${x.num}</i>`:''}${x.l}</span>`}
+$('grid').innerHTML=h;
+const lit=(e,on)=>{const a=e.target.closest('[data-w]');if(a)document.querySelectorAll(`.grid [data-w=${a.dataset.w}]`).forEach(x=>x.classList.toggle('on',on))};
+for(const id of['grid']){for(const[v,on]of[['mouseover',1],['mouseout',0],['focusin',1],['focusout',0]])$(id).addEventListener(v,e=>lit(e,!!on))}
+document.querySelectorAll('.stack tbody tr').forEach(t=>[...t.cells].forEach((c,i)=>c.dataset.l=t.closest('table').rows[0].cells[i].textContent));
+}</script></body></html>
